@@ -13,18 +13,18 @@ Java基础
 3、Redis 为什么不直接使用 C 字符串，而要自己构建一种字符串抽象类型 SDS(simple dynamic string)？
 4、Redis 的持久化方式有了解吗？能大概说一下吗？
 5、如何使用 Redis 实现一个可靠的消息队列？说一下你的设计方案。
-# # 使用 List 实现消息队列；
+6、使用 List 实现消息队列；
 使用 ZSet 实现消息队列；
 使用发布订阅者模式实现消息队列；
 使用 Stream 实现消息队列
 
-Mysql 相关
+# Mysql 相关
 Mysql 事务特性（ACID）都有哪些？具体含义是什么？
 Mysql 事务隔离级别都有哪些？各个隔离级别之间区别是什么？
 简述一下 Mysql 索引的底层实现原理。
 简述一下你对 MVCC 的理解。
 
-
+# Spring，springboot相关
 1、现在的接口用的什么协议？
 用的是restfull协议
 
