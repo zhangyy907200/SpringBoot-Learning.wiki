@@ -25,7 +25,8 @@ Mysql 事务隔离级别都有哪些？各个隔离级别之间区别是什么�
 简述一下你对 MVCC 的理解。
 
 # Spring，springboot相关
-
+1、Springboot 的start流程？
+2、@Autowired的遇到过空指针问题吗？
 
 # 20220707
 1、现在的接口用的什么协议？
