@@ -170,3 +170,6 @@ Redis实现乐观锁
 使用过 Redis 分布式锁么，它是什么回事？
 
 使用过，在分布式框架里。防止高并发下其他线程消费。可以引入分布式锁。在支付核心项目里在saga框架异步处理子事务时，使用了分布式锁。加锁之后其他线程无法执行。防止重复处理。
+
+## 设计模式
+1、单例设计模式  https://blog.csdn.net/weixin_39940206/article/details/89366157?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522165882609916782395320567%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=165882609916782395320567&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~baidu_landing_v2~default-4-89366157-null-null.142^v34^pc_rank_34,185^v2^control&utm_term=%E5%8D%95%E5%88%A9%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F&spm=1018.2226.3001.4187
