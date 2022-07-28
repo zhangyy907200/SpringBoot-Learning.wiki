@@ -1,7 +1,9 @@
 
 Java基础
 1、Java的多态
-2、
+
+2、基本数据类型
+Java 中的基本数据类型只有8个：byte、short、int、long、float、double、char、boolean
 
 
 
